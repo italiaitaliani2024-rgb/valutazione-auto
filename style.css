@@ -1,0 +1,114 @@
+/* Sfondo elegante */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #020617, #0f172a, #1e293b);
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+/* Header con logo */
+header {
+    text-align: center;
+    padding: 30px 0 10px 0;
+}
+
+.logo {
+    width: 220px;
+    height: auto;
+    filter: drop-shadow(0 0 10px rgba(0,0,0,0.5));
+}
+
+/* Box centrale */
+.container {
+    width: 90%;
+    max-width: 420px;
+    margin: 10px auto 40px auto;
+    background: rgba(15, 23, 42, 0.92);
+    padding: 25px 22px 28px 22px;
+    border-radius: 16px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.45);
+    border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+/* Titolo e sottotitolo */
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #cbd5f5;
+    margin-bottom: 18px;
+}
+
+/* Etichette */
+label {
+    font-weight: 500;
+    margin-top: 12px;
+    display: block;
+    font-size: 14px;
+}
+
+/* Input moderni */
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid rgba(148, 163, 184, 0.6);
+    background: rgba(15,23,42,0.8);
+    color: #e5e7eb;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s border-color, 0.2s background;
+}
+
+input::placeholder {
+    color: #6b7280;
+}
+
+input:focus {
+    border-color: #25D366;
+    background: rgba(15,23,42,1);
+}
+
+/* Pulsante WhatsApp */
+button {
+    width: 100%;
+    padding: 13px;
+    background: #25D366;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    margin-top: 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.18s background, 0.18s transform, 0.18s box-shadow;
+    box-shadow: 0 10px 25px rgba(37, 211, 102, 0.35);
+}
+
+button:hover {
+    background: #1ebe5d;
+    transform: translateY(-1px);
+    box-shadow: 0 14px 32px rgba(37, 211, 102, 0.5);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 8px 18px rgba(37, 211, 102, 0.35);
+}
+
+/* Nota finale */
+.note {
+    margin-top: 14px;
+    font-size: 11px;
+    color: #9ca3af;
+    text-align: center;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valutazione Auto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.svg" alt="Logo Auto Valutazioni" class="logo">
+    </header>
+
+    <div class="container">
+        <h1>Richiedi la Valutazione della Tua Auto</h1>
+        <p class="subtitle">Compila i dati in pochi secondi, ti ricontatteremo con una proposta.</p>
+
+        <label>Marca</label>
+        <input type="text" id="marca" placeholder="Es. BMW, Audi, Fiat">
+
+        <label>Modello</label>
+        <input type="text" id="modello" placeholder="Es. Serie 1, A3, Panda">
+
+        <label>Anno</label>
+        <input type="number" id="anno" placeholder="Es. 2018" min="1980" max="2099">
+
+        <label>Km</label>
+        <input type="number" id="km" placeholder="Es. 120000">
+
+        <label>Telefono</label>
+        <input type="tel" id="telefono" placeholder="Es. 3331234567">
+
+        <button onclick="inviaWhatsApp()">Invia Richiesta su WhatsApp</button>
+
+        <p class="note">Risposta rapida negli orari lavorativi. Nessun obbligo di vendita.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

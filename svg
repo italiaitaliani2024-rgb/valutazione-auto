@@ -1,0 +1,17 @@
+<svg width="320" height="80" viewBox="0 0 320 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="8" rx="18" ry="18" width="312" height="64" fill="#0f172a"/>
+  <rect x="4" y="8" rx="18" ry="18" width="312" height="64" stroke="#25D366" stroke-width="2"/>
+
+  <path d="M40 48C46 30 70 22 100 24C125 25 145 32 160 38C180 46 200 46 230 44C245 43 260 42 272 44"
+        stroke="white" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="95" cy="52" r="6" fill="#25D366"/>
+  <circle cx="210" cy="50" r="6" fill="#25D366"/>
+
+  <text x="80" y="34" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="600">
+    Auto Valutazioni
+  </text>
+  <text x="82" y="53" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="10">
+    Valutazione rapida e professionale
+  </text>
+</svg>
